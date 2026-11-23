@@ -1,7 +1,7 @@
 # GitHub Actions Failure Summary
 
 **Repository:** AbdullahHassan176/Global-ish  
-**Generated:** 2026-11-16 02:16:56 UTC  
+**Generated:** 2026-11-23 02:18:18 UTC  
 **Limit:** 50 runs per workflow
 
 ## Summary
@@ -12,6 +12,10 @@
 
 | Workflow | Run ID | Status | Created | SHA | Job | Failed Steps | Error Snippet |
 |----------|--------|--------|---------|-----|-----|--------------|---------------|
+| Security Scanning & Compliance | [45099094890](https://github.com/AbdullahHassan176/Global-ish/actions/runs/45099094890) | failure | 2026-11-23T02:14:54Z | `aa2e5de` | SAST Analysis | Run ESLint Security Rules; |  |
+| Security Scanning & Compliance | [45099094890](https://github.com/AbdullahHassan176/Global-ish/actions/runs/45099094890) | failure | 2026-11-23T02:14:54Z | `aa2e5de` | Dependency Vulnerability Scan | Run pnpm audit; |  |
+| Security Scanning & Compliance | [45099094890](https://github.com/AbdullahHassan176/Global-ish/actions/runs/45099094890) | failure | 2026-11-23T02:14:54Z | `aa2e5de` | Build Application | Build application; |  |
+| Security Scanning & Compliance | [45099094890](https://github.com/AbdullahHassan176/Global-ish/actions/runs/45099094890) | failure | 2026-11-23T02:14:54Z | `aa2e5de` | Security Policy Compliance | Set up job; |  |
 | Security Scanning & Compliance | [43790904667](https://github.com/AbdullahHassan176/Global-ish/actions/runs/43790904667) | failure | 2026-11-16T02:14:07Z | `aa2e5de` | Dependency Vulnerability Scan | Run pnpm audit; |  |
 | Security Scanning & Compliance | [43790904667](https://github.com/AbdullahHassan176/Global-ish/actions/runs/43790904667) | failure | 2026-11-16T02:14:07Z | `aa2e5de` | SAST Analysis | Run ESLint Security Rules; |  |
 | Security Scanning & Compliance | [43790904667](https://github.com/AbdullahHassan176/Global-ish/actions/runs/43790904667) | failure | 2026-11-16T02:14:07Z | `aa2e5de` | Security Policy Compliance | Set up job; |  |
@@ -60,10 +64,10 @@
 | Security Scanning & Compliance | [33350468193](https://github.com/AbdullahHassan176/Global-ish/actions/runs/33350468193) | failure | 2026-08-31T02:22:24Z | `aa2e5de` | SAST Analysis | Run ESLint Security Rules; |  |
 | Security Scanning & Compliance | [33350468193](https://github.com/AbdullahHassan176/Global-ish/actions/runs/33350468193) | failure | 2026-08-31T02:22:24Z | `aa2e5de` | Security Policy Compliance | Set up job; |  |
 | Security Scanning & Compliance | [33350468193](https://github.com/AbdullahHassan176/Global-ish/actions/runs/33350468193) | failure | 2026-08-31T02:22:24Z | `aa2e5de` | Build Application | Build application; |  |
-| Security Scanning & Compliance | [32685212998](https://github.com/AbdullahHassan176/Global-ish/actions/runs/32685212998) | failure | 2026-08-24T03:05:19Z | `aa2e5de` | Dependency Vulnerability Scan | Run pnpm audit; |  |
-| Security Scanning & Compliance | [32685212998](https://github.com/AbdullahHassan176/Global-ish/actions/runs/32685212998) | failure | 2026-08-24T03:05:19Z | `aa2e5de` | SAST Analysis | Run ESLint Security Rules; |  |
-| Security Scanning & Compliance | [32685212998](https://github.com/AbdullahHassan176/Global-ish/actions/runs/32685212998) | failure | 2026-08-24T03:05:19Z | `aa2e5de` | Security Policy Compliance | Set up job; |  |
-| Security Scanning & Compliance | [32685212998](https://github.com/AbdullahHassan176/Global-ish/actions/runs/32685212998) | failure | 2026-08-24T03:05:19Z | `aa2e5de` | Build Application | Build application; |  |
+| Security Scanning & Compliance | [32685212998](https://github.com/AbdullahHassan176/Global-ish/actions/runs/32685212998) | failure | 2026-08-24T03:05:19Z | `aa2e5de` | Dependency Vulnerability Scan | Run pnpm audit; | Logs not available |
+| Security Scanning & Compliance | [32685212998](https://github.com/AbdullahHassan176/Global-ish/actions/runs/32685212998) | failure | 2026-08-24T03:05:19Z | `aa2e5de` | SAST Analysis | Run ESLint Security Rules; | Logs not available |
+| Security Scanning & Compliance | [32685212998](https://github.com/AbdullahHassan176/Global-ish/actions/runs/32685212998) | failure | 2026-08-24T03:05:19Z | `aa2e5de` | Security Policy Compliance | Set up job; | Logs not available |
+| Security Scanning & Compliance | [32685212998](https://github.com/AbdullahHassan176/Global-ish/actions/runs/32685212998) | failure | 2026-08-24T03:05:19Z | `aa2e5de` | Build Application | Build application; | Logs not available |
 | Security Scanning & Compliance | [31989813773](https://github.com/AbdullahHassan176/Global-ish/actions/runs/31989813773) | failure | 2026-08-17T03:01:45Z | `aa2e5de` | Build Application | Build application; | Logs not available |
 | Security Scanning & Compliance | [31989813773](https://github.com/AbdullahHassan176/Global-ish/actions/runs/31989813773) | failure | 2026-08-17T03:01:45Z | `aa2e5de` | Security Policy Compliance | Set up job; | Logs not available |
 | Security Scanning & Compliance | [31989813773](https://github.com/AbdullahHassan176/Global-ish/actions/runs/31989813773) | failure | 2026-08-17T03:01:45Z | `aa2e5de` | Dependency Vulnerability Scan | Run pnpm audit; | Logs not available |
@@ -80,10 +84,10 @@
 | Security Scanning & Compliance | [30233919980](https://github.com/AbdullahHassan176/Global-ish/actions/runs/30233919980) | failure | 2026-07-27T03:09:54Z | `aa2e5de` | Build Application | Build application; | Logs not available |
 | Security Scanning & Compliance | [30233919980](https://github.com/AbdullahHassan176/Global-ish/actions/runs/30233919980) | failure | 2026-07-27T03:09:54Z | `aa2e5de` | Security Policy Compliance | Set up job; | Logs not available |
 | Security Scanning & Compliance | [30233919980](https://github.com/AbdullahHassan176/Global-ish/actions/runs/30233919980) | failure | 2026-07-27T03:09:54Z | `aa2e5de` | SAST Analysis | Run ESLint Security Rules; | Logs not available |
-| Security Scanning & Compliance | [29714033520](https://github.com/AbdullahHassan176/Global-ish/actions/runs/29714033520) | failure | 2026-07-20T03:09:41Z | `aa2e5de` | Build Application | Build application; | Logs not available |
-| Security Scanning & Compliance | [29714033520](https://github.com/AbdullahHassan176/Global-ish/actions/runs/29714033520) | failure | 2026-07-20T03:09:41Z | `aa2e5de` | SAST Analysis | Run ESLint Security Rules; | Logs not available |
-| Security Scanning & Compliance | [29714033520](https://github.com/AbdullahHassan176/Global-ish/actions/runs/29714033520) | failure | 2026-07-20T03:09:41Z | `aa2e5de` | Security Policy Compliance | Set up job; | Logs not available |
-| Security Scanning & Compliance | [29714033520](https://github.com/AbdullahHassan176/Global-ish/actions/runs/29714033520) | failure | 2026-07-20T03:09:41Z | `aa2e5de` | Dependency Vulnerability Scan | Run pnpm audit; | Logs not available |
+| Security Scanning & Compliance | [29714033520](https://github.com/AbdullahHassan176/Global-ish/actions/runs/29714033520) | failure | 2026-07-20T03:09:41Z | `aa2e5de` | Build Application |  | Logs not available |
+| Security Scanning & Compliance | [29714033520](https://github.com/AbdullahHassan176/Global-ish/actions/runs/29714033520) | failure | 2026-07-20T03:09:41Z | `aa2e5de` | SAST Analysis |  | Logs not available |
+| Security Scanning & Compliance | [29714033520](https://github.com/AbdullahHassan176/Global-ish/actions/runs/29714033520) | failure | 2026-07-20T03:09:41Z | `aa2e5de` | Security Policy Compliance |  | Logs not available |
+| Security Scanning & Compliance | [29714033520](https://github.com/AbdullahHassan176/Global-ish/actions/runs/29714033520) | failure | 2026-07-20T03:09:41Z | `aa2e5de` | Dependency Vulnerability Scan |  | Logs not available |
 | Security Scanning & Compliance | [29221070747](https://github.com/AbdullahHassan176/Global-ish/actions/runs/29221070747) | failure | 2026-07-13T03:10:01Z | `aa2e5de` | Build Application |  | Logs not available |
 | Security Scanning & Compliance | [29221070747](https://github.com/AbdullahHassan176/Global-ish/actions/runs/29221070747) | failure | 2026-07-13T03:10:01Z | `aa2e5de` | Security Policy Compliance |  | Logs not available |
 | Security Scanning & Compliance | [29221070747](https://github.com/AbdullahHassan176/Global-ish/actions/runs/29221070747) | failure | 2026-07-13T03:10:01Z | `aa2e5de` | Dependency Vulnerability Scan |  | Logs not available |
@@ -112,10 +116,10 @@
 | Security Scanning & Compliance | [26733277660](https://github.com/AbdullahHassan176/Global-ish/actions/runs/26733277660) | failure | 2026-06-01T03:18:27Z | `aa2e5de` | SAST Analysis | Run ESLint Security Rules; | Logs not available |
 | Security Scanning & Compliance | [26733277660](https://github.com/AbdullahHassan176/Global-ish/actions/runs/26733277660) | failure | 2026-06-01T03:18:27Z | `aa2e5de` | Build Application | Build application; | Logs not available |
 | Security Scanning & Compliance | [26733277660](https://github.com/AbdullahHassan176/Global-ish/actions/runs/26733277660) | failure | 2026-06-01T03:18:27Z | `aa2e5de` | Dependency Vulnerability Scan | Run pnpm audit; | Logs not available |
-| Security Scanning & Compliance | [26381332998](https://github.com/AbdullahHassan176/Global-ish/actions/runs/26381332998) | failure | 2026-05-25T03:17:36Z | `aa2e5de` | SAST Analysis | Run ESLint Security Rules; | Logs not available |
-| Security Scanning & Compliance | [26381332998](https://github.com/AbdullahHassan176/Global-ish/actions/runs/26381332998) | failure | 2026-05-25T03:17:36Z | `aa2e5de` | Security Policy Compliance | Set up job; | Logs not available |
-| Security Scanning & Compliance | [26381332998](https://github.com/AbdullahHassan176/Global-ish/actions/runs/26381332998) | failure | 2026-05-25T03:17:36Z | `aa2e5de` | Dependency Vulnerability Scan | Run pnpm audit; | Logs not available |
-| Security Scanning & Compliance | [26381332998](https://github.com/AbdullahHassan176/Global-ish/actions/runs/26381332998) | failure | 2026-05-25T03:17:36Z | `aa2e5de` | Build Application | Build application; | Logs not available |
+| Security Scanning & Compliance | [26381332998](https://github.com/AbdullahHassan176/Global-ish/actions/runs/26381332998) | failure | 2026-05-25T03:17:36Z | `aa2e5de` | SAST Analysis |  | Logs not available |
+| Security Scanning & Compliance | [26381332998](https://github.com/AbdullahHassan176/Global-ish/actions/runs/26381332998) | failure | 2026-05-25T03:17:36Z | `aa2e5de` | Security Policy Compliance |  | Logs not available |
+| Security Scanning & Compliance | [26381332998](https://github.com/AbdullahHassan176/Global-ish/actions/runs/26381332998) | failure | 2026-05-25T03:17:36Z | `aa2e5de` | Dependency Vulnerability Scan |  | Logs not available |
+| Security Scanning & Compliance | [26381332998](https://github.com/AbdullahHassan176/Global-ish/actions/runs/26381332998) | failure | 2026-05-25T03:17:36Z | `aa2e5de` | Build Application |  | Logs not available |
 | Security Scanning & Compliance | [26011592340](https://github.com/AbdullahHassan176/Global-ish/actions/runs/26011592340) | failure | 2026-05-18T03:16:56Z | `aa2e5de` | SAST Analysis |  | Logs not available |
 | Security Scanning & Compliance | [26011592340](https://github.com/AbdullahHassan176/Global-ish/actions/runs/26011592340) | failure | 2026-05-18T03:16:56Z | `aa2e5de` | Build Application |  | Logs not available |
 | Security Scanning & Compliance | [26011592340](https://github.com/AbdullahHassan176/Global-ish/actions/runs/26011592340) | failure | 2026-05-18T03:16:56Z | `aa2e5de` | Security Policy Compliance |  | Logs not available |
@@ -128,10 +132,6 @@
 | Security Scanning & Compliance | [25299199014](https://github.com/AbdullahHassan176/Global-ish/actions/runs/25299199014) | failure | 2026-05-04T03:14:17Z | `aa2e5de` | SAST Analysis |  | Logs not available |
 | Security Scanning & Compliance | [25299199014](https://github.com/AbdullahHassan176/Global-ish/actions/runs/25299199014) | failure | 2026-05-04T03:14:17Z | `aa2e5de` | Dependency Vulnerability Scan |  | Logs not available |
 | Security Scanning & Compliance | [25299199014](https://github.com/AbdullahHassan176/Global-ish/actions/runs/25299199014) | failure | 2026-05-04T03:14:17Z | `aa2e5de` | Security Policy Compliance |  | Logs not available |
-| Security Scanning & Compliance | [24974771067](https://github.com/AbdullahHassan176/Global-ish/actions/runs/24974771067) | failure | 2026-04-27T03:13:34Z | `aa2e5de` | Security Policy Compliance |  | Logs not available |
-| Security Scanning & Compliance | [24974771067](https://github.com/AbdullahHassan176/Global-ish/actions/runs/24974771067) | failure | 2026-04-27T03:13:34Z | `aa2e5de` | SAST Analysis |  | Logs not available |
-| Security Scanning & Compliance | [24974771067](https://github.com/AbdullahHassan176/Global-ish/actions/runs/24974771067) | failure | 2026-04-27T03:13:34Z | `aa2e5de` | Build Application |  | Logs not available |
-| Security Scanning & Compliance | [24974771067](https://github.com/AbdullahHassan176/Global-ish/actions/runs/24974771067) | failure | 2026-04-27T03:13:34Z | `aa2e5de` | Dependency Vulnerability Scan |  | Logs not available |
 
 ---
 *Generated by GitHub Actions Error Summarizer*
